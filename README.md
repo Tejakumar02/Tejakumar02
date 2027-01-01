@@ -19,7 +19,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-teja--kumar.netlify.app-228B22?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0a0a0a)](https://teja-kumar.netlify.app/)&nbsp;
-[![Email](https://img.shields.io/badge/Gmail-jayaramteja3-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a)](mailto:jayaramteja3@gmail.com)&nbsp;
+[![Email](https://img.shields.io/badge/Gmail-jayaramteja6-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a)](mailto:jayaramteja6@gmail.com)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Teja%20Kumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a)](https://www.linkedin.com/in/teja-kumar-g-s-373b6733a/)
 
 [![GreenyAI](https://img.shields.io/badge/GreenyAI-Live_App-0a0a0a?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=006241)](https://greenyai.streamlit.app/)
@@ -117,10 +117,10 @@ Real-time assembly-line inspection that checks **drill-tightening compliance** a
 
 ### 🧾 RAG-Powered Document Intelligence
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-4A90D9?style=flat-square)
-![PaddleOCR](https://img.shields.io/badge/PaddleOCR-003087?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-555555?style=flat-square)
 
 End-to-end **offline document Q&A and summarization** — fully air-gapped.
 
@@ -128,7 +128,7 @@ End-to-end **offline document Q&A and summarization** — fully air-gapped.
 |---------|--------|
 | Deployment | Fully **air-gapped** |
 | Retrieval | Semantic chunking + **ChromaDB** |
-| Input | OCR → embeddings → vector store |
+| Input | PDF / DOCX / TXT → embeddings → vector store |
 | Output | Structured Q&A + summarization |
 
 - Prompt-engineered LLM workflows (Mistral, LLaMA)
